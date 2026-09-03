@@ -4,12 +4,12 @@
 
 Summary:	A fast, lightweight and minimalistic Wayland terminal emulator
 Name:		foot
-Version:	1.27.0
+Version:	1.28.0
 Release:	1
 License:	MIT
 Group:		Applications/Terminal
 Source0:	https://codeberg.org/dnkl/foot/releases/download/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	555fea2c8589b1001889a42abbfde8bf
+# Source0-md5:	7b58d16fa575ab13fa99782233a20c4f
 Patch0:		x32.patch
 URL:		https://codeberg.org/dnkl/foot/
 BuildRequires:	fcft-devel < 4.0.0
@@ -28,7 +28,7 @@ BuildRequires:	systemd-devel
 BuildRequires:	tllist-devel >= 1.1.0
 BuildRequires:	wayland-devel
 BuildRequires:	wayland-protocols >= 1.45
-BuildRequires:	xorg-lib-libxkbcommon-devel >= 1.0.0
+BuildRequires:	xorg-lib-libxkbcommon-devel >= 1.6.0
 %if %{with pgo}
 BuildRequires:	cage
 BuildRequires:	fonts-TTF-DejaVu
@@ -41,7 +41,7 @@ Requires:	fcft >= 3.3.1
 Requires:	hicolor-icon-theme
 Requires:	pixman >= 0.46.0
 Requires:	terminfo >= 6.2.20210731
-Requires:	xorg-lib-libxkbcommon >= 1.0.0
+Requires:	xorg-lib-libxkbcommon >= 1.6.0
 Obsoletes:	terminfo-foot < 1.10.3-2
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
